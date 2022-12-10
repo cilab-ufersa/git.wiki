@@ -29,12 +29,12 @@
 ```mermaid
 graph LR
 A((Main))
-A --> B((Botão Verde))
-B --> C((Botão Azul))
+A --> B{{Botão Verde}}
+B --> C{{Botão Azul}}
 A --> E((Master))
 E --> G((Master))
 G --> H((Master))
-A --> F((Botão Vermelho))
+A --> F{{Botão Vermelho}}
 
 
 
