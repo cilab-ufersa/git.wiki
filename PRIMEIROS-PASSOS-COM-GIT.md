@@ -25,5 +25,16 @@
      git config --global "nome_de_usuário"
 
 
+## Branchs
+```mermaid
+graph LR
+A((Main))
+A --> B((Botão Verde))
+B --> C((Botão Azul))
+A --> E((Master))
+E --> G((Master))
+G --> H((Master))
+A --> F((Botão Vermelho))
+
 
 
