@@ -20,6 +20,10 @@
  > Configurando e-mail    
 
      git config --global "usuário.email.dominio.com"
+ > Configurando usuário   
+
+     git config --global "nome_de_usuário"
+
 
 
 
