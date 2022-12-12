@@ -1,5 +1,4 @@
 
-
 ## Criando o primeiro repositório
 >  Repositórios são os diretórios do Git, pastas onde seus projetos e futuras alterações serão salvas e criamos o mesmo por meio do seguinte comando
     
@@ -75,4 +74,16 @@ A --> F{{Botão Vermelho}}
 
      git branch botãoazul
      
- > O master é o branch primário do Git, ele é como o código principal, o main, todas as branchs são uma variação do que o Master (Main) é. 
+ > O master é o branch primário do Git, ele é como o código principal, o main, todas as branchs são uma variação do que o Master (Main) é.
+## Git e Github
+
+```mermaid
+graph LR
+A(Repos)
+A --Git Pull--> B(Repositório Remoto)
+B --Git Push--> C(Repositório Local)
+C ----> A(Repositório Local)
+
+```
+O git é um sistema de versionamento, ou seja, é uma linha do tempo dos seus códigos, arquivos diversos, dentre outros, possibilita que você vá a pontos específicos de alterações que você já fez  e possa desfazê-las, o Github serve como o local que você armazena essa mudanças em nuvem e não os perca, tendo em vista de que usando apenas o Git, o repositório que você está utilizando, é local, então é sempre importante usar um em conjunto com o outro.
+     
