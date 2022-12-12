@@ -1,5 +1,6 @@
 
-## Criando o primeiro repositório 
+
+## Criando o primeiro repositório
 >  Repositórios são os diretórios do Git, pastas onde seus projetos e futuras alterações serão salvas e criamos o mesmo por meio do seguinte comando
     
     git init
@@ -33,9 +34,29 @@
  > Commit é quando você decide salvar as alterações que fez no documento, então você da um commit por meio do seguinte comando
     
      git commit -m "comentario_aqui"
+     
 > O "-m" presente depois do comando serve pra possibilitar a adição de comentarios ao commit.
 
+## Enviando os arquivos do repositório local pro repositório remoto 
+
+ > O primeiro push que é feito, deve conter obrigatoriamente o nome do repositório remoto e também a branch especificada pra onde o push será feito.
  
+     git push -u origin master
+ > Nos demais é necessário apenas que se de o comando sem informações adicionais.
+ 
+     git push
+     
+## Fazendo atualização do repositório local de acordo com o remoto
+ > Atualizando os arquivos por meio do seguinte comando  
+   
+    git pull
+    
+> Os arquivos serão atualizados de acordo com a branch atual, atualizada no repositório remoto 
+
+## Clonando um repositório remoto
+    git clone <link do repositório>
+> é adequado que já se tenha uma pasta/diretório criado em sua máquina para que o repositório seja clonado e armazenado na mesma.
+
 ## Branchs
  > Branchs são ramificações do projeto principal, vamos imaginar que estamos desenvolvendo o front-end de um site em conjunto, e queremos criar uma variação de um Botão, sem alterar o código principal, criamos uma branch, uma variação do código principal sem alterá-lo a menos que se deseje como representado no diagrama abaixo.
 ```mermaid
@@ -49,5 +70,9 @@ G --> H((Master))
 A --> F{{Botão Vermelho}}
 ```
 > O "main" como definido, é o inicio do código padrão, também conhecido como "Master", é a linha cronológica principal, o que há nas extremidades são as branchs, variações do código principal.
-  
 
+## Criando uma Branch 
+
+     git branch botãoazul
+     
+ > O master é o branch primário do Git, ele é como o código principal, o main, todas as branchs são uma variação do que o Master (Main) é. 
