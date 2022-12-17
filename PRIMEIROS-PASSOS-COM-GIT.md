@@ -46,6 +46,7 @@
      git push
      
 ## Fazendo atualização do repositório local de acordo com o remoto
+
  > Atualizando os arquivos por meio do seguinte comando  
    
     git pull
@@ -58,23 +59,56 @@
 
 ## Branchs
  > Branchs são ramificações do projeto principal, vamos imaginar que estamos desenvolvendo o front-end de um site em conjunto, e queremos criar uma variação de um Botão, sem alterar o código principal, criamos uma branch, uma variação do código principal sem alterá-lo a menos que se deseje como representado no diagrama abaixo.
-```mermaid
-graph LR
-A((Main))
- --> B{{Botão Verde}}
-B --> C{{Botão Azul}}
-A --> E((Master))
-E --> G((Master))
-G --> H((Master))
-A --> F{{Botão Vermelho}}
-```
+
+![FLUXO_BRANCH](https://user-images.githubusercontent.com/100762620/208255885-09ad9c5d-9ccf-4b1b-a65c-bff71b444115.png)
+
 > O "main" como definido, é o inicio do código padrão, também conhecido como "Master", é a linha cronológica principal, o que há nas extremidades são as branchs, variações do código principal.
 
-## Criando uma Branch 
+##### Criando uma Branch 
 
-     git branch botãoazul
+     git branch <nome da branch>
+
+ > se você deseja criar e já ir diretamente pra branch, basta adicionar o parâmetro "-b" depois antes do nome da branch
+
+     git branch -b <nome da branch>
+
+ > Para verificar as branchs existentes, usamos o seguinte comando
+
+     git branch
+
+ > Para excluir branchs, usamos o seguinte comando
+
+     git branch
+ > 
+
      
  > O master é o branch primário do Git, ele é como o código principal, o main, todas as branchs são uma variação do que o Master (Main) é.
+
+## Checkout 
+ > Quando criamos as Branchs, ramificações do código principal fora da linha cronológica central e comitamos todas as alterações da branch que estamos, podemos mudar de uma branch pra outra, no caso de um código extenso e com uma linha do tempo com muitas branchs, usaremos o checkout e iremos definir pra qual Branch iremos.
+
+ > Imagine que temos a seguinte situação
+
+![CHECKOUT](https://user-images.githubusercontent.com/100762620/208264551-e9c29db2-1c63-42bc-a157-1dd20a13babe.png)
+
+ > No momento, estamos na Branch principal e queremos ir para a "BRANCH3", iremos prosseguir com o seguinte comando
+
+     git checkout BRANCH3
+
+ > Estaremos agora na branch "BRANCH3"
+
+
+
+## Merge 
+ > Imaginemos uma situação em qe dois merges são feitos ao mesmo tempo para a branch principal, ao mesmo tempo, então o git aciona um tratamento de colisão, manualmente você vai ver os dois códigos que foram comitados e decidir qual versão vai ser levado a branch principal,  merge é uma junção de versões diferentes do mesmo código e geralmente é usado pra tratar colisões de códigos, imaginemos também que você concluiu seu trabalho e deseja fazer com que ele retorne  aba principal, é necessário apenas que digite o comando
+
+      git merge
+
+ > depis de tratar as colisões, o código estará de volta a branch principal (Main)
+
+![FLUXO_MERGE](https://user-images.githubusercontent.com/100762620/208257374-e91f215d-9edd-4096-a1be-b3e95e2b262d.png)
+
+
 ## Git e Github
 
 ```mermaid
