@@ -56,6 +56,11 @@
 
 ## Clonando um repositório remoto
     git clone <link do repositório>
+
+> exemplo
+
+    git clone https://github.com/cilab-ufersa/git.git
+
 > é adequado que já se tenha uma pasta/diretório criado em sua máquina para que o repositório seja clonado e armazenado na mesma.
 
 ## Branchs
