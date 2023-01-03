@@ -123,6 +123,7 @@
  
 ![REBASE 8](https://user-images.githubusercontent.com/100762620/210358795-c5e22744-036b-49a3-b135-ca482a12a0b5.png)
 
+o "git rebase" deve ser utilizado mais em repositórios locais até que se tenha total controle, traz um melhor alinhamento com as outras features, mas deve ser usado com cuidado porque ele muda o histórico do Git 
  
 ## Git e Github
 
