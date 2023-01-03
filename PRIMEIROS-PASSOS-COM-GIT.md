@@ -1,8 +1,9 @@
 
+
 ## Criando o primeiro repositório
 >  Repositórios são os diretórios do Git, pastas onde seus projetos e futuras alterações serão salvas e criamos o mesmo por meio do seguinte comando
     
-    git init
+    git init	
 
 ## Verificando a situação dos arquivos presentes dentro do repositório
     git status
@@ -60,7 +61,8 @@
 ## Branchs
  > Branchs são ramificações do projeto principal, vamos imaginar que estamos desenvolvendo o front-end de um site em conjunto, e queremos criar uma variação de um Botão, sem alterar o código principal, criamos uma branch, uma variação do código principal sem alterá-lo a menos que se deseje como representado no diagrama abaixo.
 
-![FLUXO_BRANCH](https://user-images.githubusercontent.com/100762620/208255885-09ad9c5d-9ccf-4b1b-a65c-bff71b444115.png)
+![BRANCH](https://user-images.githubusercontent.com/100762620/210184683-9cde5648-139b-400a-8267-07deb8138abc.png)
+
 
 > O "main" como definido, é o inicio do código padrão, também conhecido como "Master", é a linha cronológica principal, o que há nas extremidades são as branchs, variações do código principal.
 
@@ -89,13 +91,14 @@
 
  > Imagine que temos a seguinte situação
 
-![CHECKOUT](https://user-images.githubusercontent.com/100762620/208264551-e9c29db2-1c63-42bc-a157-1dd20a13babe.png)
+![CHECKOUT](https://user-images.githubusercontent.com/100762620/210184724-fbad4455-59f7-426e-81db-ced98c3f2176.png)
+
 
  > No momento, estamos na Branch principal e queremos ir para a "BRANCH3", iremos prosseguir com o seguinte comando
 
-     git checkout BRANCH3
+     git checkout BRANCH_C
 
- > Estaremos agora na branch "BRANCH3"
+ > Estaremos agora na branch "BRANCH_C"
 
 
 
@@ -106,18 +109,23 @@
 
  > depis de tratar as colisões, o código estará de volta a branch principal (Main)
 
-![FLUXO_MERGE](https://user-images.githubusercontent.com/100762620/208257374-e91f215d-9edd-4096-a1be-b3e95e2b262d.png)
+![MERGE](https://user-images.githubusercontent.com/100762620/210184759-e5b5d0e7-8cfd-4ca6-837f-697612651460.png)
 
 
+## Rebase
+ > Quando utilizamos o "rebase", alteramos a raiz de algum fluxo de commits, digamos que começamos uma nova branch a partir de um determinado commit, visualizada da seguinte forma, aqui temos a branch principal (Main) e a partir de um segundo commit, criamos uma feature ramificada do segundo commit como mostrado no fluxograma
+![REBASE 7](https://user-images.githubusercontent.com/100762620/210358751-f5583308-d24c-4370-9ea2-e63073ef4760.png)
+
+ > Imaginando que todas as alterações presentes na BRANCH_B já foram concluídas e é hora de retornar a feature a linha cronológica principal de desenvolvimento, queremos levar tudo isso a linha principal, contando que já se esteja na feature baseado na ultima atualização que tivemos no main da seguinte forma, estando na feature eu darei o seguinte comando 
+ > 
+       git rebase main 
+ > e então sua feature será alinhada a linha cronológica principal de desenvolvimento, lembrando que no momento em que você der o comando, dependendo da IDE, é necessário que se faça com muita paciência e cuidado, pois caso tenha acontecido algum commit na linha principal, a IDE irá entrar em modo de edição pra merges, onde você vai tratar as colisões presentes no código e após isso, seu fluxo ira ficar da seguinte forma
+ 
+![REBASE 8](https://user-images.githubusercontent.com/100762620/210358795-c5e22744-036b-49a3-b135-ca482a12a0b5.png)
+
+ 
 ## Git e Github
 
-```mermaid
-graph LR
-A(Repos)
-A --Git Pull--> B(Repositório Remoto)
-B --Git Push--> C(Repositório Local)
-C ----> A(Repositório Local)
+O git é um sistema de versionamento, ou seja, é uma linha do tempo dos seus códigos, arquivos diversos, dentre outros, possibilita que você vá a pontos específicos de alterações que você já fez  e possa desfazê-las, o Github serve como o local que você armazena essa mudanças em nuvem e não os perca, tendo em vista de que usando apenas o Git, o repositório que você está utilizando, é local, então é sempre importante usar um em conjunto com o outro, funcionam exatamente como o diagrama abaixo
 
-```
-O git é um sistema de versionamento, ou seja, é uma linha do tempo dos seus códigos, arquivos diversos, dentre outros, possibilita que você vá a pontos específicos de alterações que você já fez  e possa desfazê-las, o Github serve como o local que você armazena essa mudanças em nuvem e não os perca, tendo em vista de que usando apenas o Git, o repositório que você está utilizando, é local, então é sempre importante usar um em conjunto com o outro.
-     
+![GITGITHUB](https://user-images.githubusercontent.com/100762620/208467353-7674499b-2336-4668-8105-a963ab58f1d8.png)
